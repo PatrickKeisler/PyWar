@@ -1,8 +1,13 @@
+# Import the random library
 import random
 
+# Function to create a deck of cards
 def create_deck():
+    # Define the four suits
     suits = ["Spades", "Hearts", "Diamonds", "Clubs"]
+    #suits = ["♠", "♥", "♦", "♣"]
 
+    # Define the value of each card
     ranks = {
         "2": 2,
         "3": 3,
@@ -21,13 +26,13 @@ def create_deck():
 
     deck = []
 
+    # Loop to build the deck as an array of objects
     for suit in suits:
         for rank, value in ranks.items():
             deck.append((f"{rank}-{suit}", value))
 
     return deck
 
-
+# Function to shuffle the cards
 def shuffle_deck(deck):
     random.shuffle(deck)
-    
