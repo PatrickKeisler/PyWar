@@ -20,7 +20,9 @@ def play_round(player1, player2):
         player2.append((p2_card,p2_value))
         return 2
     else:
-        print("WAR!")
+        print("============================================")
+        print(">>>>>>>>>>>>>>>  IT'S WAR!!  <<<<<<<<<<<<<<<")
+        print("============================================")
         cards_pot.append((p1_card, p1_value))
         cards_pot.append((p2_card, p2_value))
         if len(player1) >= 1 and len(player2) >= 1:
@@ -114,5 +116,7 @@ def play_war(player1, player2):
             player2.append(cards_pot.pop())
         return 2
     else:
-        print("WAR AGAIN!")
+        print("============================================")
+        print(">>>>>>>>>>>>  IT'S WAR AGAIN!!  <<<<<<<<<<<<")
+        print("============================================")
         return play_war(player1, player2)
