@@ -1,7 +1,6 @@
 # Import the Deck library
 import Deck
 import War
-#import Player
 
 # Create a variable for the players
 player1 = []
@@ -37,8 +36,9 @@ for name,value in player2:
 print()
 
 while player1 and player2:
-    # Break in case we hit 10k rounds
-    if rounds == 10001:
+    # Break here to avoid an infinite war
+    if rounds == 1000:
+        print("Time limit reached, so ending the game")
         break
     else:    
         rounds += 1
@@ -49,21 +49,26 @@ while player1 and player2:
         player1_score += 1
         print(f"Cards: P1={len(player1)} P2={len(player2)}")
         print(f"Score: P1={player1_score} P2={player2_score} Wars={War.war_count}")
+        print()
     elif winner == 2:
         player2_score += 1
         print(f"Cards: P1={len(player1)} P2={len(player2)}")
         print(f"Score: P1={player1_score} P2={player2_score} Wars={War.war_count}")
+        print()
     else:
         break
 
-print()
-if player1 > player2:
+if len(player1) > len(player2):
     print("================================================")
     print(">>>>>>>>>>>>>>>  Player1 Wins!!  <<<<<<<<<<<<<<<")
     print("================================================")
-elif player2 > player1:
+elif len(player2) > len(player1):
     print("================================================")
     print(">>>>>>>>>>>>>>>  Player2 Wins!!  <<<<<<<<<<<<<<<")
+    print("================================================")
+else:
+    print("================================================")
+    print(">>>>>>>>>>>>>>>>>  Tie Game!!  <<<<<<<<<<<<<<<<<")
     print("================================================")
 print()
 print(f"Final Cards: P1={len(player1)} P2={len(player2)}")

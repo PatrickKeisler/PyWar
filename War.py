@@ -1,6 +1,3 @@
-# Import the Deck library
-import Deck
-
 cards_pot = []
 war_count = 0
 
@@ -20,9 +17,9 @@ def play_round(player1, player2):
         player2.append((p2_card,p2_value))
         return 2
     else:
-        print("============================================")
-        print(">>>>>>>>>>>>>>>  IT'S WAR!!  <<<<<<<<<<<<<<<")
-        print("============================================")
+        print("================================================")
+        print(">>>>>>>>>>>>>>>>>  IT'S WAR!!  <<<<<<<<<<<<<<<<<")
+        print("================================================")
         cards_pot.append((p1_card, p1_value))
         cards_pot.append((p2_card, p2_value))
         if len(player1) >= 1 and len(player2) >= 1:
@@ -116,7 +113,7 @@ def play_war(player1, player2):
             player2.append(cards_pot.pop())
         return 2
     else:
-        print("============================================")
-        print(">>>>>>>>>>>>  IT'S WAR AGAIN!!  <<<<<<<<<<<<")
-        print("============================================")
+        print("================================================")
+        print(">>>>>>>>>>>>>>  IT'S WAR AGAIN!!  <<<<<<<<<<<<<<")
+        print("================================================")
         return play_war(player1, player2)
