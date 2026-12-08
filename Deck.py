@@ -36,3 +36,14 @@ def create_deck():
 # Function to shuffle the cards
 def shuffle_deck(deck):
     random.shuffle(deck)
+
+# Function to deal the cards
+def deal_cards(deck):
+    player1 = []
+    player2 = []
+
+    while deck:
+        player1.append(deck.pop())
+        player2.append(deck.pop())
+
+    return player1, player2
