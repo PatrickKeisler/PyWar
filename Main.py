@@ -47,11 +47,13 @@ while player1 and player2:
 
     if winner == 1:
         player1_score += 1
+        print("Player 1 Wins!!")
         print(f"Cards: P1={len(player1)} P2={len(player2)}")
         print(f"Score: P1={player1_score} P2={player2_score} Wars={War.war_count}")
         print()
     elif winner == 2:
         player2_score += 1
+        print("Player 2 Wins!!")
         print(f"Cards: P1={len(player1)} P2={len(player2)}")
         print(f"Score: P1={player1_score} P2={player2_score} Wars={War.war_count}")
         print()
