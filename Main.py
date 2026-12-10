@@ -24,13 +24,13 @@ player1,player2 = Deck.deal_cards(cards)
 
 # DEBUG
 print()
-print("***** Player1 *****")
+print("***** Player 1 Cards *****")
 for name,value in player1:
     print(f"{name}")
 
 # DEBUG
 print()
-print("***** Player2 *****")
+print("***** Player 2 Cards *****")
 for name,value in player2:
     print(f"{name}")
 print()
@@ -42,7 +42,9 @@ while player1 and player2:
         break
     else:    
         rounds += 1
-    
+
+    print(f"Round Number: {rounds}")
+
     winner = War.play_round(player1,player2)
 
     if winner == 1:
@@ -75,4 +77,4 @@ else:
 print()
 print(f"Final Cards: P1={len(player1)} P2={len(player2)}")
 print(f"Final Score: P1={player1_score} P2={player2_score} Wars={War.war_count}")
-print(f"Rounds: {rounds}")
+print(f"Total Rounds: {rounds}")
